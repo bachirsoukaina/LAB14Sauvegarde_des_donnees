@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F0EB">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestionnaire Bibliotheque"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3E2723"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+        <EditText
+            android:id="@+id/inputBiblioName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nom du bibliothecaire"
+            android:layout_marginBottom="10dp"/>
+        <Spinner
+            android:id="@+id/dropdownSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Mode nuit"
+                android:textColor="#3E2723"/>
+            <Switch
+                android:id="@+id/toggleNightMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <EditText
+            android:id="@+id/inputAccessKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cle d acces chiffree"
+            android:inputType="textPassword"
+            android:layout_marginBottom="14dp"/>
+        <Button
+            android:id="@+id/btnEnregistrerConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enregistrer configuration"
+            android:layout_marginBottom="6dp"/>
+        <Button
+            android:id="@+id/btnRestaurerConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restaurer configuration"
+            android:layout_marginBottom="6dp"/>
+        <Button
+            android:id="@+id/btnExporterCatalogue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exporter catalogue JSON"
+            android:layout_marginBottom="6dp"/>
+        <Button
+            android:id="@+id/btnImporterCatalogue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Importer catalogue JSON"
+            android:layout_marginBottom="6dp"/>
+        <Button
+            android:id="@+id/btnExportExterne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export stockage externe"
+            android:layout_marginBottom="6dp"/>
+        <Button
+            android:id="@+id/btnToutEffacer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tout effacer"
+            android:layout_marginBottom="12dp"/>
+        <TextView
+            android:id="@+id/zoneAffichage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#EFEBE9"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:text="-- Resultat ici --"
+            android:fontFamily="monospace"/>
+    </LinearLayout>
+</ScrollView>
